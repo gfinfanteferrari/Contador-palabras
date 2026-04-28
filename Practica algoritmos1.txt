@@ -1,0 +1,22 @@
+Problematica
+
+Usuario quiero saber cuantas letras tiene una palabra
+-----------------------
+Algortimo:
+1. Solicitar al usuario palabra
+2. contar cantidad de letras
+3. Mostrar cantidad de letras
+-----------------------
+PSEUDOCODIGO
+
+Inicio del programa
+    // Paso #1 entrada al usuario
+    Mostrar mensaje: "pone palabra"
+    Leer palabra_ingresada y asignar valor
+    definir variable "palabra_ingresada"
+    // Paso 2 contar cantidad de letras
+    cantidad_letras = longitud de palabra_ingresada
+    // Paso #3 mostrar al usuario el resultado
+    mostrar mensaje: "Palabra tiene cantidad_letras 
+Fin del programa
+-------------------------
